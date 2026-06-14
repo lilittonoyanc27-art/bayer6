@@ -1,0 +1,6 @@
+{
+  "name": "Preposiciones - Իսպաներենի նախդիրներ",
+  "description": "Իմացեք և փորձարկեք իսպաներենի նախդիրները հայերեն բացատրություններով, օրինակներով և ինտերակտիվ վարժություններով:",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
